@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup Archive",
+  "description": "A beautifully polished, highly interactive historical archive and timeline of the FIFA World Cup, spanning from 1930 to 2026 and beyond. Features formatted historical eras, tactical evolution data, and an interactive quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
